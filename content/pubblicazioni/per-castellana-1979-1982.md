@@ -683,4 +683,4 @@ che spesso si verifica il fattaccio.
 Ma il problema della rottura delle formazioni alabastrine, anche se gravissimo,
 non è però l'unico che angustia le nostre Grotte.
 
-*(continua)*
+*(continua?)*

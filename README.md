@@ -201,7 +201,9 @@ content/
 ├── novita/{_index,30 post}            → i post reali del blog WP, con categorie e anno (anni:)
 ├── eventi/{_index,4 pagine evento}    → pagina evento "evergreen" del menu, più il feed
 │                                          automatico dei post categoria Eventi (vedi sopra)
-├── relazioni/{_index,6 relazioni}     → racconti/relazioni tecniche di uscita, a cura dei soci
+├── relazioni/{_index,10 relazioni}    → racconti/relazioni tecniche di uscita, a cura dei soci
+│                                          (scritte a mano, NON generate dagli script; immagini in
+│                                          static/images/relazioni/<uscita>/)
 ├── chi-siamo/{_index,contatti,consiglio-direttivo,statuto}
 ├── esplorazioni/{_index,nazionali/,internazionali/,cavita-artificiali}
 ├── corsi/{_index,11 edizioni}         → edizioni recenti (37ª in poi), dato WordPress reale
@@ -214,8 +216,8 @@ content/
     └── corsi/{_index,19 pagine}       → edizioni 18ª–36ª
 ```
 
-451 file Markdown in totale (build corrente: `hugo --gc --minify` → 589 pagine generate,
-0 errori, 154 alias verso i vecchi URL WordPress e pre-WordPress).
+506 file Markdown in totale (build corrente: `hugo --gc --minify` → 645 pagine generate,
+0 errori, 153 alias verso i vecchi URL WordPress e pre-WordPress).
 
 Due pagine WordPress restano `<!-- TODO migrazione -->` non per un limite della
 migrazione ma perché **il DB conferma che sono vuote anche sul sito originale**:
@@ -362,8 +364,8 @@ make serve    # equivalente a "hugo server -D -F"
 make build    # equivalente a "hugo --gc --minify"
 ```
 
-Validato: 589 pagine generate (451 dal contenuto reale + sezioni/tassonomie/paginazione
-automatiche), 0 errori, 154 alias funzionanti verso i vecchi URL — sia WordPress
+Validato: 645 pagine generate (506 dal contenuto reale + sezioni/tassonomie/paginazione
+automatiche), 0 errori, 153 alias funzionanti verso i vecchi URL — sia WordPress
 (`/home/...`) sia, dove aveva senso, il sito pre-WordPress.
 
 ## Makefile: build, bozze/contenuto futuro, pulizia, pubblicazione FTP
