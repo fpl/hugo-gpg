@@ -208,6 +208,9 @@ content/
 ├── esplorazioni/{_index,nazionali/,internazionali/,cavita-artificiali}
 ├── corsi/{_index,11 edizioni}         → edizioni recenti (37ª in poi), dato WordPress reale
 ├── pubblicazioni/{_index,convegni,bollettini-puglia-grotte/}
+│                                      → include gli articoli su periodici locali, trascritti a mano
+│                                          (indice: articoli-su-periodici-e-numeri-unici-locali.md;
+│                                          immagini in static/images/pubblicazioni/<articolo>/)
 ├── museo/{_index,chi-era-franco-anelli}
 ├── ambiente/_index.md                 → contenuto assente anche a monte (vedi sotto)
 └── archivio-storico/                  → sito pre-WordPress (1999–2014), vedi sezione dedicata sopra
@@ -216,8 +219,25 @@ content/
     └── corsi/{_index,19 pagine}       → edizioni 18ª–36ª
 ```
 
-506 file Markdown in totale (build corrente: `hugo --gc --minify` → 645 pagine generate,
+511 file Markdown in totale (build corrente: `hugo --gc --minify` → 650 pagine generate,
 0 errori, 153 alias verso i vecchi URL WordPress e pre-WordPress).
+
+### Articoli su periodici locali (aggiunti a mano)
+
+Trascrizioni di articoli del Gruppo e sul Gruppo usciti su stampa locale, da scansioni
+fornite dai soci (cartella `mix/`), elencate in «Sulla stampa locale» di
+`pubblicazioni/articoli-su-periodici-e-numeri-unici-locali.md`. Non sono generate dagli
+script. Regole seguite, come per le altre pagine della sezione: testo trascritto
+integralmente, refusi evidenti corretti (annotati in un commento HTML), dati discordanti
+o parti illeggibili segnalati con `<!-- TODO migrazione -->` e `[…]` senza integrazioni
+per congettura; le fotografie di bassa qualità e le scansioni complete non vengono
+pubblicate, solo i rilievi leggibili e, se c'è, la copertina.
+
+- `la-zattera-1996-ed-e-ancora-albania.md` — «La Zattera» n. 12, settembre 1996 (rilievo KL 2)
+- `la-porta-rossa-2002-grotta-dei-coralli.md` — «La Porta Rossa», giugno 2002 (rilievo, copertina)
+- `fax-2011-i-quarantanni-del-gruppo-puglia-grotte.md` — «Fax», 19 novembre 2011
+- `fax-2011-pino-pace-racconta-giovanni-di-dio.md` — «Fax», 26 novembre 2011 (con box Spélaion)
+- `fax-2021-il-gruppo-puglia-grotte-compie-50-anni.md` — «Fax», 27 novembre 2021
 
 Due pagine WordPress restano `<!-- TODO migrazione -->` non per un limite della
 migrazione ma perché **il DB conferma che sono vuote anche sul sito originale**:
@@ -364,7 +384,7 @@ make serve    # equivalente a "hugo server -D -F"
 make build    # equivalente a "hugo --gc --minify"
 ```
 
-Validato: 645 pagine generate (506 dal contenuto reale + sezioni/tassonomie/paginazione
+Validato: 650 pagine generate (511 dal contenuto reale + sezioni/tassonomie/paginazione
 automatiche), 0 errori, 153 alias funzionanti verso i vecchi URL — sia WordPress
 (`/home/...`) sia, dove aveva senso, il sito pre-WordPress.
 

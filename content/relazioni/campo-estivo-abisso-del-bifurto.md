@@ -72,7 +72,7 @@ Superato il lago posto alla base del P.60 precedentemente citato, la squadra pre
 
 A causa di bonarie incomprensioni dovute al mescolarsi delle varie squadre pronte ad effettuare la discesa, i sacchi destinati al fondo non erano dotati di sufficiente attrezzatura (essenzialmente non vi erano spit/fix, placchette/anelli e moschettoni in quantità tale da assicurare agli armatori di poter completare le operazioni fino al fondo).
 
-Giampaolo e Alessio proseguono l'armo del P.88 che conduce quasi alla «serpentina», per poi risalire assieme a Marni Vizzi e portare all'esterno l'informazione connessa all'attrezzatura mancante. Nel mentre soggiunge Dario Nicoletti, membro del Gruppo Speleologico Piemontese, il quale trasporta del materiale d'armo (comunque probabilmente non sufficiente al raggiungimento del fondo).
+Giampaolo e Alessio proseguono l'armo del P.88 che conduce quasi alla «serpentina», per poi risalire assieme a Marni Vizzi e portare all'esterno l'informazione connessa all'attrezzatura mancante. Nel mentre soggiunge Dario, membro del Gruppo Speleologico Piemontese, il quale trasporta del materiale d'armo (comunque probabilmente non sufficiente al raggiungimento del fondo).
 
 Dario completa l'armo dei pochi salti che separano il P.88 dalla zona d'allestimento del Campo. Quest'ultimo viene poi approntato dai 3 rimasti, Dario, Francesca e lo scrivente.
 
@@ -98,7 +98,7 @@ Passata una prima notte nell'abisso, caratterizzata da un sonno intermittente ed
 
 Le condizioni reali degli armi e delle corde (da informazioni riferite da una piccola squadra che aveva effettuato una discesa verso il fondo nei mesi precedenti, dovevano essere presenti dal Campo in poi) non erano ben note, pertanto si prosegue con l'intenzione poi di riportare all'esterno informazioni aggiornate.
 
-Dario Nicoletti eseguirà la quasi totalità dell'armo, ad eccezione di alcuni passaggi finali.
+Dario eseguirà la quasi totalità dell'armo, ad eccezione di alcuni passaggi finali.
 
 Le condizioni dell'attrezzamento sono idonee alla prosecuzione dell'armo, pertanto si procede oltre, nel susseguirsi di salti e pozzi caratterizzati da totale verticalità ed ambienti ampi e fangosi.
 
@@ -119,11 +119,11 @@ Tuttavia, un quantomai provvidenziale (per non dire miracoloso) *coup de théât
 
 La sera del giorno prima, una volta rientrati dagli Anconetani e riuniti in pizzeria con gli altri, è stata proprio Marni Vizzi, appena risalita dalla grotta, a riferire che Marco e Francesca erano rimasti giù al campo interno in attesa di materiale per finire di armare la via principale, e che non sarebbero usciti finché non fosse arrivato. Con grande sconcerto è emerso che Domenico, Alessia e Davide, erano gli unici realmente interessati ad aiutarli, poiché gli altri ritenevano che il campo fosse appena iniziato e che prima o poi sarebbero comunque usciti.
 
-Così, nonostante la forte stanchezza accumulata nella giornata precedente, sono tornati in grotta per raggiungerli (col cavolo che li lasciavano in grotta, in attesa del materiale finché la stanchezza non li avesse fatti desistere e tornare indietro), insieme a loro c'era Federico Lupo del Gruppo Speleologico Piemontese (GSP).
+Così, nonostante la forte stanchezza accumulata nella giornata precedente, sono tornati in grotta per raggiungerli (col cavolo che li lasciavano in grotta, in attesa del materiale finché la stanchezza non li avesse fatti desistere e tornare indietro), insieme a loro c'era Federico del Gruppo Speleologico Piemontese (GSP).
 
 La grotta si è rivelata spettacolare ma impegnativa: la progressione è avvenuta su corde bagnate, infangate e datate, con armi e corde sovrapposte che rendevano difficile distinguere la via corretta. Sul grande pozzo da circa 60 metri che atterra sul laghetto, Domenico (appesantito dal sacco con la corda appeso al maillon, dallo zaino e dalla corporatura) ha raggiunto una velocità inaspettata al punto da far fumare pericolosamente il discensore, e fermandosi a un metro e mezzo da terra.
 
-Raggiunto il bivacco a -450 metri, la squadra ha trovato l'attrezzatura ma non i compagni, già scesi oltre. Visto che Davide aveva completato il corso di speleologia da appena un anno e che tutti erano provati dal giorno prima, il gruppo ha deciso di lasciare il materiale a Federico Lupo (il quale, non essendo sceso il giorno prima, era più fresco e deciso a proseguire) e di iniziare la risalita.
+Raggiunto il bivacco a -450 metri, la squadra ha trovato l'attrezzatura ma non i compagni, già scesi oltre. Visto che Davide aveva completato il corso di speleologia da appena un anno e che tutti erano provati dal giorno prima, il gruppo ha deciso di lasciare il materiale a Federico (il quale, non essendo sceso il giorno prima, era più fresco e deciso a proseguire) e di iniziare la risalita.
 
 Anche la risalita è stata intensa: immersi in uno stato di trance lungo i pozzi, a causa della variazione di direzione della corda su un frazionamento, il croll di Domenico si è aperto improvvisamente lasciandolo appeso alla longe della maniglia, un'esperienza che ha comunque contribuito ad alleggerirlo corporalmente e affinare la tecnica di progressione su corda.
 

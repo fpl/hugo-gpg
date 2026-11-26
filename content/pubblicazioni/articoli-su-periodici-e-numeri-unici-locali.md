@@ -76,3 +76,20 @@ del Sud-Est barese* e altro.
 - [Speleologi in azione. L'antica cisterna di via
   Bini](/pubblicazioni/speleologi-in-azione-porta-grande-2002/), di Pino Pace, su
   «Porta Grande», n. 197, 14 dicembre 2002.
+- **«La Zattera»**, periodico castellanese, n. 12, settembre 1996: [«...ed è ancora
+  Albania»](/pubblicazioni/la-zattera-1996-ed-e-ancora-albania/), di Giuseppe
+  Savino, sulla spedizione Kulmakut '96 (con il rilievo della Shpella KL 2).
+- **«La Porta Rossa»**, periodico di Gioia del Colle, anno XV n. 4, giugno 2002:
+  [la Grotta dei Coralli](/pubblicazioni/la-porta-rossa-2002-grotta-dei-coralli/),
+  esplorata e rilevata dal Gruppo il 18 maggio 2002 (con il rilievo).
+- **«Fax - I fatti della settimana»** (edizione di Castellana-Grotte), per gli
+  anniversari del Gruppo:
+  - 19 novembre 2011: [I quarant'anni del Gruppo Puglia
+    Grotte](/pubblicazioni/fax-2011-i-quarantanni-del-gruppo-puglia-grotte/), di
+    Manuela Palmitessa;
+  - 26 novembre 2011: [Pino Pace racconta Giovanni
+    Di Dio](/pubblicazioni/fax-2011-pino-pace-racconta-giovanni-di-dio/), di Manuela
+    Palmitessa, con il box sul programma di Spélaion 2011;
+  - 27 novembre 2021: [Il Gruppo Puglia Grotte compie 50
+    anni](/pubblicazioni/fax-2021-il-gruppo-puglia-grotte-compie-50-anni/), sulla
+    presentazione di *Castellana e le sue Grotte* nella Grave.
