@@ -1,6 +1,6 @@
 ---
 title: "Articoli su periodici e numeri unici locali"
-description: "Contributi del Gruppo Puglia Grotte pubblicati su piccoli periodici e numeri unici di Castellana-Grotte, dal 1972 al 2022: La Vite, 'a semenzèdd', La Forbice, Per Castellana, Fogli per Castellana, i numeri unici del 1991, Porta Grande."
+description: "Contributi del Gruppo Puglia Grotte pubblicati su piccoli periodici e numeri unici di Castellana-Grotte, dal 1972 al 2022: La Vite, 'a semenzèdd', La Forbice, Per Castellana, Fogli per Castellana, i numeri unici del 1991, Porta Grande. Con un rimando agli articoli sulle riviste di «Umanesimo della Pietra» di Martina Franca (1990-2016)."
 ---
 
 Accanto ai [bollettini](/pubblicazioni/bollettini-puglia-grotte/) e ai
@@ -70,6 +70,15 @@ del Sud-Est barese* e altro.
   fuori commercio.
 - [Puglia Grotte 20°: numero unico per i vent'anni del
   Gruppo](/pubblicazioni/numero-unico-20-anni-1991/), novembre 1991.
+
+## Sulle riviste di «Umanesimo della Pietra» (Martina Franca)
+
+Non sono periodici castellanesi, ma completano questa rassegna le riviste
+dell'Associazione Gruppo Umanesimo della Pietra di Martina Franca, *Umanesimo
+della Pietra - Verde* e *Riflessioni - Umanesimo della Pietra*, con articoli più
+ampi e documentati usciti tra il 1990 e il 2016: sono raccolti nella pagina
+[«Umanesimo della Pietra»: gli articoli del Gruppo Puglia
+Grotte](/pubblicazioni/umanesimo-della-pietra-articoli-del-gruppo-puglia-grotte/).
 
 ## Sulla stampa locale
 
