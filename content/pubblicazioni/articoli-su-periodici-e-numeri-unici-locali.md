@@ -1,6 +1,6 @@
 ---
 title: "Articoli su periodici e numeri unici locali"
-description: "Contributi del Gruppo Puglia Grotte pubblicati su piccoli periodici e numeri unici di Castellana-Grotte, dal 1972 al 2022: La Vite, 'a semenzèdd', La Forbice, Per Castellana, Fogli per Castellana, i numeri unici del 1991, Porta Grande. Con un rimando agli articoli sulle riviste di «Umanesimo della Pietra» di Martina Franca (1990-2016)."
+description: "Contributi del Gruppo Puglia Grotte pubblicati su piccoli periodici e numeri unici di Castellana-Grotte, dal 1972 al 2022: La Vite, 'a semenzèdd', La Forbice, Per Castellana, Fogli per Castellana, i numeri unici del 1991, «Susasuso» del CE.RI.CA., La Zattera, Porta Grande. Con un rimando agli articoli sulle riviste di «Umanesimo della Pietra» di Martina Franca (1990-2016)."
 ---
 
 Accanto ai [bollettini](/pubblicazioni/bollettini-puglia-grotte/) e ai
@@ -71,6 +71,22 @@ del Sud-Est barese* e altro.
 - [Puglia Grotte 20°: numero unico per i vent'anni del
   Gruppo](/pubblicazioni/numero-unico-20-anni-1991/), novembre 1991.
 
+## «Susasuso» (CE.RI.CA., 1993-1995)
+
+Numero unico fuori commercio, a cura del CE.RI.CA. (Centro Ricerche Castellanesi per la
+tutela dei beni storici, artistici e naturali), di cui si conoscono qui i numeri del maggio
+1993, 1994 e 1995; la testata ha come emblema la testina neolitica di Grotta Pacelli. Tre
+articoli dei soci del Gruppo:
+
+- n. 5, maggio 1993, p. 6: Vincenzo Manghisi, [La Grotta di Torre di Mastro: una cavità
+  importante per il «rilancio» delle Grotte di
+  Castellana](/pubblicazioni/susasuso-5-1993-grotta-di-torre-di-mastro/);
+- n. 6, maggio 1994, pp. [7]-8: Vincenzo Manghisi e Pino Pace, [La Neviera di San Nicola
+  di Genna](/pubblicazioni/susasuso-6-1994-neviera-di-san-nicola-di-genna/), con la sezione
+  del rilievo del Gruppo (testo incompleto: manca la fine);
+- n. 7, maggio 1995, p. 9: Vincenzo Manghisi, [Grotta
+  Pacelli](/pubblicazioni/susasuso-7-1995-grotta-pacelli/), con il rilievo di Franco Orofino.
+
 ## Sulle riviste di «Umanesimo della Pietra» (Martina Franca)
 
 Non sono periodici castellanesi, ma completano questa rassegna le riviste
@@ -88,6 +104,9 @@ Grotte](/pubblicazioni/umanesimo-della-pietra-articoli-del-gruppo-puglia-grotte/
 - **«La Zattera»**, periodico castellanese, n. 12, settembre 1996: [«...ed è ancora
   Albania»](/pubblicazioni/la-zattera-1996-ed-e-ancora-albania/), di Giuseppe
   Savino, sulla spedizione Kulmakut '96 (con il rilievo della Shpella KL 2).
+- **«Porta Grande»**, n. 48, agosto 1997, p. 13, nella pagina per il centenario
+  dell'alluvione del 1896: Vincenzo Manghisi, [Alluvioni e dissesto idrogeologico a
+  Castellana-Grotte](/pubblicazioni/porta-grande-1997-alluvioni-e-dissesto-idrogeologico/).
 - **«La Porta Rossa»**, periodico di Gioia del Colle, anno XV n. 4, giugno 2002:
   [la Grotta dei Coralli](/pubblicazioni/la-porta-rossa-2002-grotta-dei-coralli/),
   esplorata e rilevata dal Gruppo il 18 maggio 2002 (con il rilievo).
