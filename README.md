@@ -239,6 +239,22 @@ pubblicate, solo i rilievi leggibili e, se c'è, la copertina.
 - `fax-2011-pino-pace-racconta-giovanni-di-dio.md` — «Fax», 26 novembre 2011 (con box Spélaion)
 - `fax-2021-il-gruppo-puglia-grotte-compie-50-anni.md` — «Fax», 27 novembre 2021
 
+### Articoli su «Umanesimo della Pietra» (aggiunti a mano)
+
+Articoli di Pino Pace e coautori sulle riviste dell'Associazione Gruppo Umanesimo della
+Pietra di Martina Franca, trascritti dai PDF dei fascicoli pubblicati sul sito
+dell'Associazione (elenco di partenza: la scheda dell'autore) e, per i due numeri senza
+PDF (2003 e 2016), dagli estratti scansionati forniti dal Gruppo. Indice:
+`pubblicazioni/umanesimo-della-pietra-articoli-del-gruppo-puglia-grotte.md`; le nove
+pagine sono `pubblicazioni/umanesimo-della-pietra-<anno>-*.md` (1990, 1991, 1993, 1995,
+1996, 2002, 2003, 2007, 2016), le immagini in `static/images/pubblicazioni/umanesimo-della-pietra/`.
+Il testo è stato ricavato con OCR (`tesseract -l ita` su pagine renderizzate a 300 dpi:
+il livello testo di molti PDF è inutilizzabile) e corretto a vista sulle immagini. Corsivi,
+note e bibliografie seguono l'originale; riprodotti solo rilievi, carte e sezioni, non
+le fotografie. Ogni pagina cita autori, rivista, numero, pagine e Associazione, con link
+alla scheda del numero e al PDF (per il 2003 e il 2016, solo alla scheda). Lavoro svolto
+sul branch `umanesimo-della-pietra`.
+
 Due pagine WordPress restano `<!-- TODO migrazione -->` non per un limite della
 migrazione ma perché **il DB conferma che sono vuote anche sul sito originale**:
 `ambiente/_index.md` e `esplorazioni/cavita-artificiali.md`. Non vanno riempite con

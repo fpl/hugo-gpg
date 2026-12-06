@@ -67,6 +67,12 @@ Del 1991 è anche il foglio a larga tiratura [Puglia Grotte](/pubblicazioni/pugl
 
 Gli articoli e i notiziari del Gruppo usciti su periodici e numeri unici locali (*La Vite*, *'a semenzèdd'*, *La Forbice*, *Porta Grande* e altri) sono raccolti nella pagina [Articoli su periodici e numeri unici locali](/pubblicazioni/articoli-su-periodici-e-numeri-unici-locali/ "Articoli su periodici e numeri unici locali").
 
+Fuori da Castellana, Pino Pace e altri autori, tra cui Simone Pinto, Giuseppe
+Savino, Domenico Sgobba e Vincenzo Manghisi, hanno scritto di grotte e carsismo
+sulle riviste dell'Associazione Gruppo Umanesimo della Pietra di Martina Franca:
+gli articoli, dal 1990 al 2016, sono elencati in [«Umanesimo della Pietra»: gli
+articoli del Gruppo Puglia Grotte](/pubblicazioni/umanesimo-della-pietra-articoli-del-gruppo-puglia-grotte/ "Umanesimo della Pietra: gli articoli del Gruppo Puglia Grotte").
+
 Ma non ci sono soltanto le nostre pubblicazioni, a parlare di speleologia...
 Quella del Gruppo Puglia Grotte è una delle biblioteche speleologiche più ricche del Mezzogiorno.
 
