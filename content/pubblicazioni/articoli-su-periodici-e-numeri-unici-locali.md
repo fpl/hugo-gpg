@@ -83,7 +83,7 @@ articoli dei soci del Gruppo:
   Castellana](/pubblicazioni/susasuso-5-1993-grotta-di-torre-di-mastro/);
 - n. 6, maggio 1994, pp. [7]-8: Vincenzo Manghisi e Pino Pace, [La Neviera di San Nicola
   di Genna](/pubblicazioni/susasuso-6-1994-neviera-di-san-nicola-di-genna/), con la sezione
-  del rilievo del Gruppo (testo incompleto: manca la fine);
+  del rilievo del Gruppo;
 - n. 7, maggio 1995, p. 9: Vincenzo Manghisi, [Grotta
   Pacelli](/pubblicazioni/susasuso-7-1995-grotta-pacelli/), con il rilievo di Franco Orofino.
 
@@ -107,6 +107,10 @@ Grotte](/pubblicazioni/umanesimo-della-pietra-articoli-del-gruppo-puglia-grotte/
 - **«Porta Grande»**, n. 48, agosto 1997, p. 13, nella pagina per il centenario
   dell'alluvione del 1896: Vincenzo Manghisi, [Alluvioni e dissesto idrogeologico a
   Castellana-Grotte](/pubblicazioni/porta-grande-1997-alluvioni-e-dissesto-idrogeologico/).
+- **«La Zattera»**, n. 59, Speciale Natale 2001 (dicembre), p. 19: Giuseppe Savino,
+  [Gruppo Puglia Grotte: un percorso lungo
+  trent'anni](/pubblicazioni/la-zattera-2001-gruppo-puglia-grotte-un-percorso-lungo-trentanni/),
+  bilancio dei primi trent'anni del Gruppo.
 - **«La Porta Rossa»**, periodico di Gioia del Colle, anno XV n. 4, giugno 2002:
   [la Grotta dei Coralli](/pubblicazioni/la-porta-rossa-2002-grotta-dei-coralli/),
   esplorata e rilevata dal Gruppo il 18 maggio 2002 (con il rilievo).

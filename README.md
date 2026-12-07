@@ -234,8 +234,9 @@ per congettura; le fotografie di bassa qualità e le scansioni complete non veng
 pubblicate, solo i rilievi leggibili e, se c'è, la copertina.
 
 - `la-zattera-1996-ed-e-ancora-albania.md` — «La Zattera» n. 12, settembre 1996 (rilievo KL 2)
+- `la-zattera-2001-gruppo-puglia-grotte-un-percorso-lungo-trentanni.md` — «La Zattera» n. 59, Speciale Natale 2001
 - `porta-grande-1997-alluvioni-e-dissesto-idrogeologico.md` — «Porta Grande» n. 48, agosto 1997 (solo l'articolo di Manghisi della pagina)
-- `susasuso-5-1993-*`, `susasuso-6-1994-*` (incompleto, manca la fine), `susasuso-7-1995-*` — «Susasuso», numero unico del CE.RI.CA. (testate in `static/images/pubblicazioni/periodici-locali/`; rilievi Neviera e Grotta Pacelli)
+- `susasuso-5-1993-*`, `susasuso-6-1994-*`, `susasuso-7-1995-*` — «Susasuso», numero unico del CE.RI.CA. (testate in `static/images/pubblicazioni/periodici-locali/`; rilievi Neviera e Grotta Pacelli)
 - `la-porta-rossa-2002-grotta-dei-coralli.md` — «La Porta Rossa», giugno 2002 (rilievo, copertina)
 - `fax-2011-i-quarantanni-del-gruppo-puglia-grotte.md` — «Fax», 19 novembre 2011
 - `fax-2011-pino-pace-racconta-giovanni-di-dio.md` — «Fax», 26 novembre 2011 (con box Spélaion)
