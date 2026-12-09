@@ -23,3 +23,7 @@
   * Susasuso n. 6 (maggio 1994): conferma che la prima pagina dell'articolo sulla Neviera sia la 7 (numero dedotto da quello della seconda, l'8);
   * Susasuso n. 7 (maggio 1995): sostituire il rilievo di Grotta Pacelli con una scansione a 300 dpi della p. 9 (il PNG fornito è 582×949 px);
   * Susasuso: sono noti solo i numeri 5, 6 e 7 (maggio 1993-1995); non risultano i numeri 1-4 né i successivi, e il luogo di stampa non è indicato nelle testate;
+* Articoli dei bollettini 2008/2015/2024 ricavati dai PDF (vedi README, «Articoli dei bollettini 2008, 2015 e 2024»):
+  * 2008: il testo viene da OCR e non è stato riletto riga per riga contro la scansione; vanno ricontrollati refusi, nomi propri, richiami di nota (spesso persi o resi male) e corsivi (in gran parte persi);
+  * 2008: le tabelle del catasto della Basilicata (Tab. II e III) e la Tab. I dell'area carsica di Castellana sono immagini; valutare se trascriverle in Markdown;
+  * `bollettini-puglia-grotte/2008/ricordo-di-vito-mancini.md` riprende quasi alla lettera il testo già presente in `archivio-storico/soci-scomparsi/vito-fiore-mancini.md`: decidere se collegare le due pagine o tenerne una sola.

@@ -242,6 +242,31 @@ pubblicate, solo i rilievi leggibili e, se c'è, la copertina.
 - `fax-2011-pino-pace-racconta-giovanni-di-dio.md` — «Fax», 26 novembre 2011 (con box Spélaion)
 - `fax-2021-il-gruppo-puglia-grotte-compie-50-anni.md` — «Fax», 27 novembre 2021
 
+### Articoli dei bollettini 2008, 2015 e 2024 (dai PDF)
+
+I tre bollettini disponibili solo in PDF (2008:
+`static/archivio-storico/legacy/bollettini/2008/GPGBollettino2008.pdf`; 2015 e 2024:
+`static/downloads/bollettino_<anno>.pdf`) sono stati scomposti in un articolo per pagina:
+`pubblicazioni/bollettini-puglia-grotte/<anno>/<slug>.md` (15 + 27 + 17 pagine, compresi
+«Speleo Flash» ed elenco soci), immagini in
+`static/images/pubblicazioni/bollettini-puglia-grotte/<anno>/<slug>/`. Gli indici
+`bollettini-puglia-grotte/bollettino-{2008,2015,2024}.md` linkano ogni voce; ogni cartella
+d'annata ha un `_index.md` (pagina elenco `/pubblicazioni/bollettini-puglia-grotte/<anno>/`,
+esclusa con `build: list: never` dalla lista della sezione bollettini, che resta di sole
+copertine).
+
+- 2015 e 2024: testo dal livello testo del PDF (`pdftohtml -xml`, con corsivi, note e
+  titoli ricostruiti dalle posizioni e dai font), poi rivisto.
+- 2008: il livello testo è inutilizzabile (font senza mappatura Unicode), testo ricavato
+  con OCR (`tesseract -l ita` a 300 dpi, con immagini e didascalie mascherate); i
+  maiuscoletti di autori e testate sono stati ricostruiti, i corsivi in genere persi.
+  Le pagine lo dichiarano («Trascrizione (OCR)»).
+- Riprodotti solo rilievi, carte, grafici, disegni, dipinti e francobolli (Speleo Flash
+  2015); nessuna fotografia, né in bianco e nero né a colori. Tabelle trascritte in
+  Markdown dove leggibili, altrimenti riprodotte come immagini (catasto della Basilicata
+  e Tab. I dell'area carsica di Castellana, 2008; tabella riassuntiva dell'*Italodytes*,
+  2024).
+
 ### Articoli su «Umanesimo della Pietra» (aggiunti a mano)
 
 Articoli di Pino Pace e coautori sulle riviste dell'Associazione Gruppo Umanesimo della
