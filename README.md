@@ -201,7 +201,7 @@ content/
 ├── novita/{_index,30 post}            → i post reali del blog WP, con categorie e anno (anni:)
 ├── eventi/{_index,4 pagine evento}    → pagina evento "evergreen" del menu, più il feed
 │                                          automatico dei post categoria Eventi (vedi sopra)
-├── relazioni/{_index,10 relazioni}    → racconti/relazioni tecniche di uscita, a cura dei soci
+├── relazioni/{_index,12 relazioni}    → racconti/relazioni tecniche di uscita, a cura dei soci
 │                                          (scritte a mano, NON generate dagli script; immagini in
 │                                          static/images/relazioni/<uscita>/)
 ├── chi-siamo/{_index,contatti,consiglio-direttivo,statuto}
@@ -219,8 +219,8 @@ content/
     └── corsi/{_index,19 pagine}       → edizioni 18ª–36ª
 ```
 
-511 file Markdown in totale (build corrente: `hugo --gc --minify` → 650 pagine generate,
-0 errori, 153 alias verso i vecchi URL WordPress e pre-WordPress).
+590 file Markdown in totale (build corrente: `hugo --gc --minify` → 732 pagine generate,
+0 errori, 156 alias verso i vecchi URL WordPress e pre-WordPress).
 
 ### Articoli su periodici locali (aggiunti a mano)
 
@@ -428,8 +428,8 @@ make serve    # equivalente a "hugo server -D -F"
 make build    # equivalente a "hugo --gc --minify"
 ```
 
-Validato: 650 pagine generate (511 dal contenuto reale + sezioni/tassonomie/paginazione
-automatiche), 0 errori, 153 alias funzionanti verso i vecchi URL — sia WordPress
+Validato: 732 pagine generate (590 dal contenuto reale + sezioni/tassonomie/paginazione
+automatiche), 0 errori, 156 alias funzionanti verso i vecchi URL — sia WordPress
 (`/home/...`) sia, dove aveva senso, il sito pre-WordPress.
 
 ## Makefile: build, bozze/contenuto futuro, pulizia, pubblicazione FTP
