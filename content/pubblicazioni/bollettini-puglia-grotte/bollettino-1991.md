@@ -31,7 +31,7 @@ lastmod: 2026-08-01
 5.  *Una nuova cavità: "Grotta Scialpi" (Comune di Manduria - Ta)*  
     Giuseppe Savino  
       
-6.  [*Le Grotte delle Madonna delle Grazie a Putignano (Bari)*](/archivio-storico/bollettini/1991/comparellimanghisi-1991/ "Le Grotte delle Madonna delle Grazie a Putignano (Bari)")  
+6.  [*La Grotta della Madonna delle Grazie a Putignano (Bari)*](/archivio-storico/bollettini/1991/comparellimanghisi-1991/ "La Grotta della Madonna delle Grazie a Putignano (Bari)")  
     Antonio Comparelli - Vincenzo Manghisi  
       
 7.  *Ritrovamenti archeologici nella "Lama di Tagliamento" in territorio di Monopoli (Bari)*  
