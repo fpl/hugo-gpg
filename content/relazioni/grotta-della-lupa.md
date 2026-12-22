@@ -13,13 +13,13 @@ categories:
 
 **Orario ingresso:** ore 11:30 — **Orario uscita:** ore 18:00
 
-**Accompagnatrice:** Serena, dello Speleo Club Chieti
+**Partecipanti:** Modesto Tartarelli, Rosanna Romanazzi, Francesco Ostuni, Antonio Dimasi, Francesca Bellino, Mattia Caputo, Mattia Orsini, Davide Damiani, Riccardo Ivone, Emanuele Longo, Marianna Turturo, Marni Vizzi e Serena D.
+
+**Accompagnatrice:** Serena D., dello Speleo Club Chieti
 
 **Relazione a cura di** Emanuele Longo e Marianna Turturo, corsisti 2026
 
 **Foto a cura di** Francesca Bellino e Mattia Caputo
-
-<!-- TODO migrazione: il PDF non indica i partecipanti del GPG. Da chiedere e aggiungere qui. -->
 
 <figure>
 <img src="/images/relazioni/grotta-della-lupa/rilievo-pianta.jpg" width="1400" height="990" alt="Rilievo in pianta della Grotta della Lupa, con l'ingresso dalla miniera, il Ramo dei Vaghi, il Ramo di Monte e il Pozzo Daniele" />
@@ -33,7 +33,7 @@ categories:
 
 **6 novembre – la vigilia**
 
-Ogni esplorazione comincia molto prima di entrare in grotta. A volte con la preparazione dell'attrezzatura, altre con un viaggio, ma quasi sempre con una tavola imbandita. Alle ore 21:00 ci ritroviamo a Lettomanoppello, presso la trattoria «Liconicella», tipica locanda di montagna, particolarmente consigliata per gli speleologi di passaggio nella zona. La grotta dista circa 14 chilometri, percorribili in una trentina di minuti. La cena diventa rapidamente parte integrante della spedizione: carbonara, ravioli al sugo, fettuccine al tartufo, tre spiedoni di arrosto con patate. Per concludere, torta e amari.
+Ogni uscita speleologica comincia molto prima di entrare in grotta. A volte con la preparazione dell'attrezzatura, altre con un viaggio, ma quasi sempre con una tavola imbandita. Alle ore 21:00 ci ritroviamo a Lettomanoppello, presso la trattoria «Liconicella», tipica locanda di montagna, particolarmente consigliata per gli speleologi di passaggio nella zona. La grotta dista circa 14 chilometri, percorribili in una trentina di minuti. La cena diventa rapidamente parte integrante della spedizione: carbonara, ravioli al sugo, fettuccine al tartufo, tre spiedoni di arrosto con patate. Per concludere, torta e amari.
 
 Un recupero energetico decisamente abbondante, ma necessario per affrontare la giornata successiva.
 
@@ -110,7 +110,7 @@ In questa occasione le condizioni incontrate ci impediscono di proseguire oltre.
 
 **Osservazioni geologiche**
 
-Durante l'esplorazione vengono individuate alcune crepe e fratture nella roccia, che meritano attenzione e un eventuale approfondimento. È stata avanzata l'ipotesi di un possibile collegamento con la sequenza sismica che ha interessato l'Abruzzo e il Centro Italia tra il 2016 e il 2017, ma non disponiamo di elementi sufficienti per confermare questa interpretazione. Sarebbe opportuno documentare fotograficamente queste evidenze per consentire eventuali successive valutazioni.
+Durante l'uscita vengono individuate alcune crepe e fratture nella roccia, che meritano attenzione e un eventuale approfondimento. È stata avanzata l'ipotesi di un possibile collegamento con la sequenza sismica che ha interessato l'Abruzzo e il Centro Italia tra il 2016 e il 2017, ma non disponiamo di elementi sufficienti per confermare questa interpretazione. Sarebbe opportuno documentare fotograficamente queste evidenze per consentire eventuali successive valutazioni.
 
 **Ore 18:00 – il ritorno in superficie**
 
