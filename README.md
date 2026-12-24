@@ -267,6 +267,15 @@ copertine).
   e Tab. I dell'area carsica di Castellana, 2008; tabella riassuntiva dell'*Italodytes*,
   2024).
 
+### Articoli del bollettino 1986 (da scansione)
+
+Il bollettino 1986 non ha un PDF sul sito: gli articoli sono stati trascritti da una
+scansione a stampa (OCR `tesseract -l ita`, poi rivisto sulle immagini delle pagine) in
+`pubblicazioni/bollettini-puglia-grotte/1986/`, con le stesse convenzioni delle altre
+annate: rilievi, grafici, disegni e logo riprodotti, fotografie no (con l'eccezione del
+montaggio disegno e foto di p. 34). Le voci 14–17 dell'indice sono sezioni della pagina
+«Speleo Flash». L'articolo di Comparelli resta in `archivio-storico/bollettini/1986/`.
+
 ### Articoli su «Umanesimo della Pietra» (aggiunti a mano)
 
 Articoli di Pino Pace e coautori sulle riviste dell'Associazione Gruppo Umanesimo della

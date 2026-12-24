@@ -2,7 +2,7 @@
 title: "Bollettino 1986"
 date: 1986-11-16
 anni: "1986"
-lastmod: 2026-08-01
+lastmod: 2026-12-24
 ---
 
 <figure>
@@ -10,62 +10,60 @@ lastmod: 2026-08-01
 <figcaption>Bollettino 1986</figcaption>
 </figure>
 
-*Il testo integrale online è disponibile solo per gli articoli con un link qui sotto; gli altri restano documentati solo in questo indice, come nel bollettino a stampa dell'epoca.*
-
 **Indice**  
   
   
 
-1.  *Presentazione*  
+1.  [*Presentazione*](/pubblicazioni/bollettini-puglia-grotte/1986/presentazione/ "Presentazione")  
     Vincenzo Manghisi  
       
-2.  *48° anniversario della scoperta delle Grotte di Castellana*  
+2.  [*48° anniversario della scoperta delle Grotte di Castellana*](/pubblicazioni/bollettini-puglia-grotte/1986/anniversario-scoperta-grotte-di-castellana/ "48° anniversario della scoperta delle Grotte di Castellana")  
     G. Savino  
       
-3.  *Riflessioni suIla giornata ecologica nelle Grotte di Castellana*  
+3.  [*Riflessioni sulla giornata ecologica nelle Grotte di Castellana*](/pubblicazioni/bollettini-puglia-grotte/1986/giornata-ecologica/ "Riflessioni sulla giornata ecologica nelle Grotte di Castellana")  
     F. Franzoso  
       
-4.  *La Voragine "La Cupa" (13 Pu) e i suoi rifiuti*  
+4.  [*La Voragine “La Cupa” (13 Pu) e i suoi rifiuti*](/pubblicazioni/bollettini-puglia-grotte/1986/voragine-la-cupa/ "La Voragine “La Cupa” (13 Pu) e i suoi rifiuti")  
     A. Totaro  
       
 5.  [*Prima tappa verso alcune grotte-santuario. La Grotta di S. Michele a Monte Laureto (Putignano)*](/archivio-storico/bollettini/1986/comparelli-1986/ "Prima tappa verso alcune grotte-santuario. La Grotta di S. Michele a Monte Laureto (Putignano)")  
     A. Comparelli  
       
-6.  *La Grotta della Ferrata nel comune di Ruvo di Puglia*  
+6.  [*La Grotta della Ferrata nel comune di Ruvo di Puglia*](/pubblicazioni/bollettini-puglia-grotte/1986/grotta-della-ferrata/ "La Grotta della Ferrata nel comune di Ruvo di Puglia")  
     M. Capone, F. Larocca  
       
-7.  *Scheda catastale della "1" Grotta Marina di S. Nicola Arcella (181 Cb - CS)*  
+7.  [*Scheda catastale della “1ª Grotta Marina di S. Nicola Arcella” (181 Cb - CS)*](/pubblicazioni/bollettini-puglia-grotte/1986/grotta-marina-san-nicola-arcella/ "Scheda catastale della “1ª Grotta Marina di S. Nicola Arcella” (181 Cb - CS)")  
     M. Cavalleri  
       
-8.  *La Grotta di Acquafredda neI comune di Quindici (AV)*  
+8.  [*La Grotta di Acquafredda nel comune di Quindici (AV)*](/pubblicazioni/bollettini-puglia-grotte/1986/grotta-di-acquafredda/ "La Grotta di Acquafredda nel comune di Quindici (AV)")  
     V. Mancini  
       
-9.  *Il mondo di Franco*  
+9.  [*Il mondo di Franco*](/pubblicazioni/bollettini-puglia-grotte/1986/il-mondo-di-franco/ "Il mondo di Franco")  
     P. Pace  
       
-10. *I Corsi di Speleologia di 1" livello organizzati dal Gruppo Puglia Grotte*  
+10. [*I Corsi di Speleologia di 1° livello organizzati dal Gruppo Puglia Grotte*](/pubblicazioni/bollettini-puglia-grotte/1986/i-corsi-di-speleologia/ "I Corsi di Speleologia di 1° livello organizzati dal Gruppo Puglia Grotte")  
     G. Campanella  
       
-11. *Bibliografia speleologica degli scritti dei soci del G.P.G. dalla fondazione (1971) a tutto il 1985*  
+11. [*Bibliografia speleologica degli scritti dei soci del G.P.G. dalla fondazione (1971) a tutto il 1985*](/pubblicazioni/bollettini-puglia-grotte/1986/bibliografia-speleologica-gpg/ "Bibliografia speleologica degli scritti dei soci del G.P.G. dalla fondazione (1971) a tutto il 1985")  
     V. Manghisi  
       
-12. *Legge Regionale del 3 ottobre 1986 n. 32. Tutela e valorizzazione del patrimonio speleologico. Norme per Io sviluppo della Speleologia*  
+12. [*Legge Regionale del 3 ottobre 1986 n. 32. Tutela e valorizzazione del patrimonio speleologico. Norme per lo sviluppo della Speleologia*](/pubblicazioni/bollettini-puglia-grotte/1986/legge-regionale-32-1986/ "Legge Regionale del 3 ottobre 1986 n. 32. Tutela e valorizzazione del patrimonio speleologico. Norme per lo sviluppo della Speleologia")  
     Regione Puglia  
       
-13. *Speleo Flash*  
+13. [*Speleo Flash*](/pubblicazioni/bollettini-puglia-grotte/1986/speleo-flash/ "Speleo Flash")  
       
-14. *Gli stagni artificiali del Bosco Selva (Alberobello)*  
+14. [*Gli stagni artificiali del Bosco Selva (Alberobello)*](/pubblicazioni/bollettini-puglia-grotte/1986/speleo-flash/#gli-stagni-artificiali-del-bosco-selva-alberobello "Gli stagni artificiali del Bosco Selva (Alberobello)")  
     S. Frisenda  
       
-15. *Inghiottitoio della Lama d'Inferno*  
+15. [*Inghiottitoio della Lama d’Inferno*](/pubblicazioni/bollettini-puglia-grotte/1986/speleo-flash/#inghiottitoio-della-lama-dinferno "Inghiottitoio della Lama d’Inferno")  
     G.P.G.  
       
-16. *Castellana e Frasassi: problemi simili*  
+16. [*Castellana e Frasassi: problemi simili*](/pubblicazioni/bollettini-puglia-grotte/1986/speleo-flash/#castellana-e-frasassi-problemi-simili "Castellana e Frasassi: problemi simili")  
     V. Manghisi  
       
-17. *Turismo speleologico a Polignano a Mare (Bari)*  
+17. [*Turismo speleologico a Polignano a Mare (Bari)*](/pubblicazioni/bollettini-puglia-grotte/1986/speleo-flash/#turismo-speleologico-a-polignano-a-mare-bari "Turismo speleologico a Polignano a Mare (Bari)")  
     V. Manghisi  
       
-18. *XV Congresso Nazionale di Speleologia*  
+18. [*XV Congresso Nazionale di Speleologia*](/pubblicazioni/bollettini-puglia-grotte/1986/xv-congresso-nazionale/ "XV Congresso Nazionale di Speleologia")  
       
-19. *Soci del Gruppo Puglia Grotte nel 1986*
+19. [*Soci del Gruppo Puglia Grotte nel 1986*](/pubblicazioni/bollettini-puglia-grotte/1986/soci/ "Soci del Gruppo Puglia Grotte nel 1986")
