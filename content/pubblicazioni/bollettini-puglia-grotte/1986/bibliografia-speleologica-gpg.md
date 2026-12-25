@@ -34,17 +34,17 @@ L’unica nota dolorosa è stata la perdita del caro amico Alberto Pinto, che ta
 ### Anno 1972
 
 2. G.P.G., *Gruppo Puglia Grotte* - U Cendr’ (Castellana-Grotte), numero unico castellanese, Pasqua 1972: 14.
-3. G.P.G., *È nato il 7° Gruppo di Soccorso Speleologico* - La Vite (Castellana-Grotte), numero unico castellanese, Natale 1972.
+3. G.P.G., *[È nato il 7° Gruppo di Soccorso Speleologico](/pubblicazioni/la-vite-1972-gruppo-di-soccorso-speleologico/)* - La Vite (Castellana-Grotte), numero unico castellanese, Natale 1972.
 4. VIVIAN W., *Incontro con la speleologia* - Iter (Castellana-Grotte), numero unico: 5 e 7.
 
 ### Anno 1973
 
-5. BRASCHI G., *Spedizione “Corchia ’73”* - Fogli per Castellana (Castellana-Grotte), n° 5, dicembre 1973: 156-1634.
+5. BRASCHI G., *[Spedizione “Corchia ’73”](/pubblicazioni/spedizione-al-corchia-1973/)* - Fogli per Castellana (Castellana-Grotte), n° 5, dicembre 1973: 156-1634.
 6. CLORI M.L., *Insediamento paleolitico in territorio di Conversano (Bari)* - Fogli per Castellana (Castellana-Grotte), n° 5, dicembre 1973: 64-72.
 7. CLORI M.L., *Il “protoappenninico” nelle Murge baresi sud-orientali* - Analisi della Facoltà di Lettere e Filosofia, Università di Bari (Bari), Vol. 16: 1-64, 1 tav.
 8. CLORI M.L., *La Grotta Pacelli* - Conversano (Conversano), numero unico, ottobre 1973: 28-31.
-9. G.P.G., *Notiziario G.P.G.* - ’A Semenzèdd (Castellana-Grotte), numero unico, Pasqua 1973: 13.
-10. PACE P., *Bollettino G.P.G.* - Fogli per Castellana (Castellana-Grotte), n° 5, dicembre 1973: 155-156.
+9. G.P.G., *[Notiziario G.P.G.](/pubblicazioni/a-semenzedd-1973-notiziario-gpg/)* - ’A Semenzèdd (Castellana-Grotte), numero unico, Pasqua 1973: 13.
+10. PACE P., *[Bollettino G.P.G.](/pubblicazioni/fogli-per-castellana-n5-1973/)* - Fogli per Castellana (Castellana-Grotte), n° 5, dicembre 1973: 155-156.
 
 ### Anno 1974
 
@@ -57,10 +57,10 @@ L’unica nota dolorosa è stata la perdita del caro amico Alberto Pinto, che ta
 
 ### Anno 1976
 
-14. G.P.G., *Bollettino G.P.G.* - Fogli per Castellana (Castellana-Grotte), n° 6, marzo 1976: 132-136.
-15. CAMPANELLA G., *Notiziario G.P.G. Ricognizione del Bifurto del 7 dicembre 1975* - La Forbice (Castellana-Grotte), 2 (1): 15.
+14. G.P.G., *[Bollettino G.P.G.](/pubblicazioni/fogli-per-castellana-n6-1976/)* - Fogli per Castellana (Castellana-Grotte), n° 6, marzo 1976: 132-136.
+15. CAMPANELLA G., *[Notiziario G.P.G. Ricognizione del Bifurto del 7 dicembre 1975](/pubblicazioni/la-forbice-1-angolo-incantato-primi-passi-primi-successi/#ricognizione-del-bifurto-del-7-dicembre-1975)* - La Forbice (Castellana-Grotte), 2 (1): 15.
 16. LEONE G., MANGHISI V., ANGIÒ E.C., *La Grotta delle Volpi* - La Stadia (Cosenza), 11 (4): 46-47.
-17. PINTO S., *Angolo Incantato: primi passi, primi successi* - La Forbice (Castellana-Grotte), 2 (1): 14.
+17. PINTO S., *[Angolo Incantato: primi passi, primi successi](/pubblicazioni/la-forbice-1-angolo-incantato-primi-passi-primi-successi/#angolo-incantato-primi-passi-primi-successi)* - La Forbice (Castellana-Grotte), 2 (1): 14.
 
 ### Anno 1977
 
@@ -70,22 +70,22 @@ L’unica nota dolorosa è stata la perdita del caro amico Alberto Pinto, che ta
 
 ### Anno 1978
 
-21. G.P.G., *Tunisia ’77. 1ª Spedizione Speleologica Internazionale del G.P.G.* - La Forbice (Castellana-Grotte), 4 (1): 20.
+21. G.P.G., *[Tunisia ’77. 1ª Spedizione Speleologica Internazionale del G.P.G.](/pubblicazioni/la-forbice-7-tunisia-77/)* - La Forbice (Castellana-Grotte), 4 (1): 20.
 22. G.P.G., *Tunisia ’77. 1ª Spedizione Speleologica Internazionale del G.P.G.* - Notiziario S.S.I. (Napoli), 9 (1-2): 6 e 24.
 23. NOVELLI G., PALMISANO P., *Problemi di tecnica “sola fune”* - Notiziario S.S.I. (Napoli), 9 (1-2): 111-115.
 24. PINTO S., *Attività nel 1977 del VII Gruppo* - Bollettino del Corpo Naz. Soccorso Alpino (Trieste), n° 7: 18.
 
 ### Anno 1979
 
-25. G.P.G., *Bollettino G.P.G.* - Fogli per Castellana (Castellana-Grotte), n° 7-8, 1977-1978: 317-319.
-26. PACE P., *Ancora l’Angolo Incantato* - Fogli per Castellana (Castellana-Grotte), n° 7-8, 1977-1978: 320-323.
+25. G.P.G., *[Bollettino G.P.G.](/pubblicazioni/fogli-per-castellana-n7-8-1977-78/)* - Fogli per Castellana (Castellana-Grotte), n° 7-8, 1977-1978: 317-319.
+26. PACE P., *[Ancora l’Angolo Incantato](/pubblicazioni/ancora-langolo-incantato/)* - Fogli per Castellana (Castellana-Grotte), n° 7-8, 1977-1978: 320-323.
 27. PINTO S., *Grotte di Castellana. Esiste ancora il problema della loro conservazione?* - La Voce del Mezzogiorno (Bari), Anno XIX, n° 2, Bari 12 febbraio 1979: 5.
 
 ### Anno 1980
 
 28. G.P.G., *Castellana: lettera aperta del Gruppo Puglia Grotte. Fermare i lavori per impedire danni fatali* - La Voce del Mezzogiorno (Bari), Anno XX, n° 2, Bari 2 aprile 1980.
 29. PALMISANO P., NOVELLI G., *La spedizione Italiana Speleo-Etnologica “Tunisia 1977”* - Quaderni Museo di Speleologia “V. Rivera” (L’Aquila), 6 (11): 43-56.
-30. PINTO S., *Museo speleologico: ha quasi 30 anni ma non li dimostra!* - Per Castellana (Castellana-Grotte), Anno II, n° 1, 31 maggio 1980: 5.
+30. PINTO S., *[Museo speleologico: ha quasi 30 anni ma non li dimostra!](/pubblicazioni/per-castellana-1979-1982/#maggio-1980--museo-speleologico-ha-quasi-30-anni-ma-non-li-dimostra)* - Per Castellana (Castellana-Grotte), Anno II, n° 1, 31 maggio 1980: 5.
 31. PINTO S., *Attività nel 1979 del VII Gruppo* - Bollettino C.A.I. del Corpo Naz. Soccorso Alpino (Trieste), n° 9: 18-19.
 32. PINTO S., *Attività nel 1980 del VII Gruppo* - Bollettino C.A.I. del Corpo Naz. Soccorso Alpino (Trieste), n° 9: 22.
 
@@ -93,21 +93,21 @@ L’unica nota dolorosa è stata la perdita del caro amico Alberto Pinto, che ta
 
 33. BRASCHI G., *La guida speleologica: esperienze e considerazioni* - Atti Convegno Internaz. sulla grotte turistiche, Aspetti scientifici, tecnici ed economici (Borgio Verezzi, 20-21-22 marzo 1981) - Le Grotte d’Italia (Castellana-Grotte 1982), Vol. X: 259-269.
 34. PACE P., *Le Grotte di Castellana “Pozzo Cucù” un anno dopo* - La Voce dei Trulli (Alberobello), Anno I, n° 3/4: 12-13.
-35. PACE P., *Il G.P.G. dopo 10 anni - Concluso il 3° Corso di speleologia* - Per Castellana (Castellana-Grotte), Anno III, n° 1: 5.
+35. PACE P., *[Il G.P.G. dopo 10 anni - Concluso il 3° Corso di speleologia](/pubblicazioni/per-castellana-1979-1982/#dicembre-1981--il-gpg-dopo-10-anni-concluso-il-3-corso-di-speleologia)* - Per Castellana (Castellana-Grotte), Anno III, n° 1: 5.
 
 ### Anno 1982
 
 36. DE MARZO L., VIT S., *Note sulla presenza di* Batrisodes oculatus *Aubè (Coleoptera, Pselaphidae) in una grotta di Puglia* - Entomologica (Bari), 17 (16-12-1982): 149-162.
 37. MANGHISI V., *Una nuova grotta a Castellana* - Speleologia, Rivista S.S.I., n° 8, dicembre 1982: 27-28.
-38. PACE P., *Avviamo una riflessione sul futuro delle Grotte* - Per Castellana (Castellana-Grotte), Anno IV, n° 1, aprile 1982: 4-5.
-39. PINTO S., *Perché siamo contrari alla seconda uscita alle Grotte di Castellana* - Per Castellana (Castellana-Grotte), anno IV, n. 1, aprile 1982: 4-5.
+38. PACE P., *[Avviamo una riflessione sul futuro delle Grotte](/pubblicazioni/per-castellana-1979-1982/#aprile-1982--avviamo-una-riflessione-sul-futuro-delle-grotte)* - Per Castellana (Castellana-Grotte), Anno IV, n° 1, aprile 1982: 4-5.
+39. PINTO S., *[Perché siamo contrari alla seconda uscita alle Grotte di Castellana](/pubblicazioni/per-castellana-1979-1982/#aprile-1982--perché-siamo-contrari-alla-seconda-uscita-alle-grotte-di-castellana)* - Per Castellana (Castellana-Grotte), anno IV, n. 1, aprile 1982: 4-5.
 
 ### Anno 1983
 
 40. DE MARZO L., VIT S., *Contributo alla conoscenze delle Batrisinae paleartiche (Coleoptera, Pselaphidae). Le ghiandole antennali nei maschi di* Batrisus *Aubè e* Batrisodes *Reitter: variazioni morfologiche, istologia e valore tassonomico* - Entomologica (Bari), 18 (15-10-1983): 77-110.
-41. MANGHISI V., *Leggende carsiche del sud-est barese* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 269-279.
-42. PACE P., *Le nuove grotte di Pozzo Cucù. Racconto di una scoperta* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 257-268.
-43. PACE P., *Bollettino G.P.G. - La grande avventura* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 281-289.
+41. MANGHISI V., *[Leggende carsiche del sud-est barese](/pubblicazioni/leggende-carsiche-del-sud-est-barese/)* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 269-279.
+42. PACE P., *[Le nuove grotte di Pozzo Cucù. Racconto di una scoperta](/pubblicazioni/le-nuove-grotte-di-pozzo-cucu/)* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 257-268.
+43. PACE P., *[Bollettino G.P.G. - La grande avventura](/pubblicazioni/la-grande-avventura/)* - Fogli per Castellana (Castellana-Grotte), n° 9-10, dicembre 1982: 281-289.
 
 ### Anno 1984
 
