@@ -267,6 +267,14 @@ copertine).
   e Tab. I dell'area carsica di Castellana, 2008; tabella riassuntiva dell'*Italodytes*,
   2024).
 
+### Articoli del bollettino 1984 (da scansione)
+
+Come il 1986: trascritti da una scansione a stampa in
+`pubblicazioni/bollettini-puglia-grotte/1984/`, con rilievi, disegni e grafici riprodotti
+e fotografie no. Il rilievo delle Grotte di Pozzo Cucù, allegato fuori testo tra le pp. 16 e 17,
+viene da una scansione separata, ripulita. Indirizzi privati, numeri di telefono e casella
+postale delle pp. 96–97 sono omessi.
+
 ### Articoli del bollettino 1986 (da scansione)
 
 Il bollettino 1986 non ha un PDF sul sito: gli articoli sono stati trascritti da una
